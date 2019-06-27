@@ -1,7 +1,23 @@
 # All about clans...
+Clans have a maximum member limit of **20**
+
+Each member provides **5** max power to a clan, the more members you have, the more items you can store in the clan vault.
+
 The clan command is the base command for all commands that deal with clans. Not specifying a clan sub-command will cause the command to default to the `info` sub-command. 
 
 In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN EVER`
+
+## Clan ranks
+- **Leader**
+  - Highest rank in the clan
+  - Can promote, demote, and kick members.
+- **Officer**
+  - Second highest rank
+  - Can invite new members, take items out of the clan vault
+- **Recruit**
+  - New member rank
+  - Users power is contributed to the clan
+  - Can deposit items/money into the clan but can't take withdraw them.
 
 ## Clan power
 Clan power is separated into three categories:
@@ -10,9 +26,19 @@ Clan power is separated into three categories:
 - **Current power** - The current power of a clan is the sum of every members power, this decreases each time you kill a member of the clan.
 - **Max power** - The maximum possible power a clan can have.
 
-**If the current power is lower than the used power, the clan is eligible to be raided.**
+Each time a member of a clan dies, they lose power and impact their clans `current power`. **If you can bring a clans current power lower than their `used power`, they are eligible to be raided.**
 
 # How to use the clan sub-commands
-| Command |                What it does               |             Usage           | Example |
-| :-----: | :---------------------------------------: | :-------------------------: | :-----: |
-| create  | Creates a new clan at the cost of $50,000 | `t-clan create <clan name>` | Soon... |
+
+| Command |                What it does               | Rank requirement |             Usage           | Example |
+| :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
+| create  | Creates a new clan at the cost of $50,000 | None | `t-clan create <clan name>` | Soon... |
+| info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | Soon... |
+| vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | Soon... |
+| leave | Leave your current clan | None | `t-clan leave` | Soon... |
+| deposit/put | Deposit items/money into your clan | None | `t-clan deposit <item/money> <amount>` | Soon... |
+| withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | Soon... |
+| invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | Soon... |
+| promote | Promotes a member in your clan to a higher rank | `Leader`+ | `t-clan promote <@mention>` | Soon... |
+| demote | Demotes a member in your clan to a lower rank | `Leader`+ | `t-clan demote <@mention>` | Soon... |
+| kick | Kicks a member | `Leader`+ | `t-clan kick <@mention>` | Soon... |
