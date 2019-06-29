@@ -39,6 +39,7 @@ Each time a member of a clan dies, they lose power and impact their clans `curre
 | deposit/put | Deposit items/money into your clan | None | `t-clan deposit <item/money> <amount>` | Soon... |
 | withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | Soon... |
 | invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | Soon... |
+| setstatus | Change the status of your clan | `Officer`+ | `t-clan setstatus <status to set>` | Soon... |
 | promote | Promotes a member in your clan to a higher rank | `Leader`+ | `t-clan promote <@mention>` | Soon... |
 | demote | Demotes a member in your clan to a lower rank | `Leader`+ | `t-clan demote <@mention>` | Soon... |
 | kick | Kicks a member | `Leader`+ | `t-clan kick <@mention>` | Soon... |
