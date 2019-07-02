@@ -16,7 +16,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 | info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595649020932784128/claninfo.png) |
 | vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650066849464341/clanvault.png) |
 | leave | Leave your current clan | None | `t-clan leave` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650320491610132/unknown.png) |
-| raid | Raid another clan | None | `t-clan raid <clan name>` | Soon... |
+| raid | Raid another clan | None | `t-clan raid <clan name>` | [Link](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-raiding) |
 | deposit/put | Deposit items/money into your clan | None | `t-clan deposit <item/money> <amount>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595651037038116883/clandeposit.png) |
 | withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595651495408697354/clanwithdraw.png) |
 | invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595652945065017400/unknown.png) |
