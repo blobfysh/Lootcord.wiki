@@ -35,7 +35,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 - **Recruit**
   - New member rank
   - Users power is contributed to the clan
-  - Can deposit items/money into the clan but can't take withdraw them.
+  - Can deposit items/money into the clan but can't withdraw items.
 
 ## Clan power
 Clan power is separated into three categories:
