@@ -7,6 +7,23 @@ The clan command is the base command for all commands that deal with clans. Not 
 
 In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN EVER`
 
+# Clan Commands
+
+| Command |                What it does               | Rank requirement |             Usage           | Example |
+| :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
+| create  | Creates a new clan at the cost of $50,000 | None | `t-clan create <clan name>` | Soon... |
+| info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | Soon... |
+| vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | Soon... |
+| leave | Leave your current clan | None | `t-clan leave` | Soon... |
+| raid | Raid another clan | None | `t-clan raid <clan name>` | Soon... |
+| deposit/put | Deposit items/money into your clan | None | `t-clan deposit <item/money> <amount>` | Soon... |
+| withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | Soon... |
+| invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | Soon... |
+| setstatus | Change the status of your clan | `Officer`+ | `t-clan setstatus <status to set>` | Soon... |
+| promote | Promotes a member in your clan to a higher rank | `Leader`+ | `t-clan promote <@mention>` | Soon... |
+| demote | Demotes a member in your clan to a lower rank | `Leader`+ | `t-clan demote <@mention>` | Soon... |
+| kick | Kicks a member | `Leader`+ | `t-clan kick <@mention>` | Soon... |
+
 ## Clan ranks
 - **Leader**
   - Highest rank in the clan
@@ -28,18 +45,18 @@ Clan power is separated into three categories:
 
 Each time a member of a clan dies, they lose power and impact their clans `current power`. **If you can bring a clans current power lower than their `used power`, they are eligible to be raided.**
 
-# How to use the clan sub-commands
+# Clan Raiding
+When a clan is using more power than they currently have, they can be raided with the `raid` command.
 
-| Command |                What it does               | Rank requirement |             Usage           | Example |
-| :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
-| create  | Creates a new clan at the cost of $50,000 | None | `t-clan create <clan name>` | Soon... |
-| info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | Soon... |
-| vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | Soon... |
-| leave | Leave your current clan | None | `t-clan leave` | Soon... |
-| deposit/put | Deposit items/money into your clan | None | `t-clan deposit <item/money> <amount>` | Soon... |
-| withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | Soon... |
-| invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | Soon... |
-| setstatus | Change the status of your clan | `Officer`+ | `t-clan setstatus <status to set>` | Soon... |
-| promote | Promotes a member in your clan to a higher rank | `Leader`+ | `t-clan promote <@mention>` | Soon... |
-| demote | Demotes a member in your clan to a lower rank | `Leader`+ | `t-clan demote <@mention>` | Soon... |
-| kick | Kicks a member | `Leader`+ | `t-clan kick <@mention>` | Soon... |
+When you successfully raid another clan you will see a message telling you to pick an amount of items to steal from their vault. **The number of items you can steal is the amount of power they are using minus their current power.**
+
+After the raid is finished, your clan will be put on a **1 hour** cooldown before being able to raid any other clans.
+
+### Raid Rewards
+- Money stolen = 1/3rd of what clan had in bank.
+- A number of items from their vault depending on how much current power they had when you raided them.
+
+### Example showing what a successful clan raid looks like:
+![](https://cdn.discordapp.com/attachments/593560100732665886/595624024139104256/unknown.png)
+![](https://cdn.discordapp.com/attachments/593560100732665886/595624080288382983/unknown.png)
+![](https://cdn.discordapp.com/attachments/593560100732665886/595624187117305877/unknown.png)
