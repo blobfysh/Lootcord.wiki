@@ -46,6 +46,9 @@ Clan power is separated into three categories:
 
 Each time a member of a clan dies, they lose power and impact their clans `current power`. **If you can bring a clans current power lower than their `used power`, they are eligible to be raided.**
 
+### How do I increase my clan power?
+Your power will passively increase by 1 every **2 hours**.
+
 # Clan Raiding
 When a clan is using more power than they currently have, they can be raided with the `raid` command.
 
