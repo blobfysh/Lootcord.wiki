@@ -1,13 +1,20 @@
 # All about clans...
+**Similar to the Minecraft Factions plugin!**
+
 Clans have a maximum member limit of **20**
 
-Each member provides **5** max power to a clan, the more members you have, the more items you can store in the clan vault.
+Each member can provide up to **5** power to a clan. The more members you have, the more combined power, allowing more items to be stored in the clan vault.
 
+## What do clans do?
+Clans allow you to team up with other players and combine loot into a shared inventory (vault). 
+
+Clan members cannot attack each other.
+
+All members pool their power together for a higher combined [clan power](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-power) which allows more item storage in the vault (1 power = 1 slot).
+# Clan Commands
 The clan command is the base command for all commands that deal with clans. Not specifying a clan sub-command will cause the command to default to the `info` sub-command. 
 
 In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN EVER`
-
-# Clan Commands
 
 | Command |                What it does               | Rank requirement |             Usage           | Example |
 | :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
