@@ -11,6 +11,8 @@ Clans allow you to team up with other players and combine loot into a shared inv
 Clan members cannot attack each other.
 
 All members pool their power together for a higher combined [clan power](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-power) which allows more item storage in the vault (1 power = 1 slot).
+
+NEW - All money in the clan bank gets bonus interest money at the end of each day (12AM UTC). The interest rate of a clan depends on the number of members, more members = higher interest (**Each member adds 0.5% interest, up to 10% max**).
 # Clan Commands
 The clan command is the base command for all commands that deal with clans. Not specifying a clan sub-command will cause the command to default to the `info` sub-command. 
 
@@ -55,6 +57,17 @@ Each time a member of a clan dies, they lose power and impact their clans `curre
 
 ### How do I increase my clan power?
 Your power will passively increase by 1 every **2 hours**.
+
+## Clan Interest
+Money you put in the clan bank will gain interest every night at 12AM (UTC). The starting interest rate is 0.5% and increases by 0.5% with each member that joins the clan up to a max of 10%.
+
+**What is interest?**
+
+Interest is free income added the the money in the clan bank based on how much money there is.
+
+**Example**
+
+If you had $100,000 in the bank, and your interest rate was 5%, you would get $5000 every day just for having the money in the bank.
 
 # Clan Raiding
 When a clan is using more power than they currently have, they can be raided with the `raid` command.
