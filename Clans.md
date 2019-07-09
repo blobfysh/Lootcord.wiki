@@ -21,7 +21,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 | Command |                What it does               | Rank requirement |             Usage           | Example |
 | :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
 | help  | Show all clan commands | None | `t-clan help` | N/A |
-| create  | Creates a new clan at the cost of $75,000 | None | `t-clan create <clan name>` | [Link](https://cdn.discordapp.com/attachments/593560100732665886/595639500709822464/unknown.png) |
+| create  | Creates a new clan at the cost of $25,000 | None | `t-clan create <clan name>` | [Link](https://cdn.discordapp.com/attachments/593560100732665886/595639500709822464/unknown.png) |
 | info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595649020932784128/claninfo.png) |
 | vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650066849464341/clanvault.png) |
 | leave | Leave your current clan | None | `t-clan leave` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650320491610132/unknown.png) |
