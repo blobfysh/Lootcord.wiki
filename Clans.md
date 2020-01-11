@@ -30,13 +30,15 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 | withdraw/take | Withdraw items/money from your clan | `Officer`+ | `t-clan withdraw <item/money> <amount>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595651495408697354/clanwithdraw.png) |
 | invite | Invite a user to your clan | `Officer`+ | `t-clan invite <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595652945065017400/unknown.png) |
 | setstatus | Change the status of your clan | `Officer`+ | `t-clan setstatus <status to set>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595653643647057930/unknown.png) |
-| promote | Promotes a member in your clan to a higher rank | `Leader`+ | `t-clan promote <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595653898770055169/unknown.png) |
-| demote | Demotes a member in your clan to a lower rank | `Leader`+ | `t-clan demote <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595654382423375880/unknown.png) |
+| promote | Promotes a member in your clan to a higher rank | `Co-Leader`+ | `t-clan promote <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595653898770055169/unknown.png) |
+| demote | Demotes a member in your clan to a lower rank | `Co-Leader`+ | `t-clan demote <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595654382423375880/unknown.png) |
 | kick | Kicks a member | `Leader`+ | `t-clan kick <@mention>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595654555442741279/unknown.png) |
 
 ## Clan ranks
 - **Leader**
   - Highest rank in the clan
+  - Can kick members.
+- **Co-Leader**
   - Can promote, demote, and kick members.
 - **Officer**
   - Second highest rank
