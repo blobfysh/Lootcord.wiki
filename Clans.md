@@ -23,6 +23,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 | help  | Show all clan commands | None | `t-clan help` | N/A |
 | create  | Creates a new clan at the cost of $25,000 | None | `t-clan create <clan name>` | [Link](https://cdn.discordapp.com/attachments/593560100732665886/595639500709822464/unknown.png) |
 | info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595649020932784128/claninfo.png) |
+| logs    | Look up a clans logs or view your own clan logs. Show withdraws, deposits, raids, members joining/leaving | None | `t-clan logs <clan name>` | [Link](https://cdn.discordapp.com/attachments/542248243313246208/674186225468309514/unknown.png) |
 | vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650066849464341/clanvault.png) |
 | leave | Leave your current clan | None | `t-clan leave` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650320491610132/unknown.png) |
 | raid | Raid another clan | `Trusted`+ | `t-clan raid <clan name>` | [Link](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-raiding) |
@@ -39,7 +40,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
   - Highest rank in the clan
   - Can kick members.
 - **Co-Leader**
-  - Can promote, demote, and kick members.
+  - Can promote and demote members.
 - **Officer**
   - Second highest rank
   - Can invite new members, take items out of the clan vault
