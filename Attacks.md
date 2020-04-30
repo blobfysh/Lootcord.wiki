@@ -3,10 +3,18 @@ You can attack other players by using a weapon on them. This is done with the `u
 
 When you attack, you will receive an attack cooldown based on the weapon you used to attack, you can check how long the weapon's cooldown is with the `item` command, ex. `t-item rock` to see how long an attack cooldown would be when using a rock.
 
+Note that guns have a chance of breaking, if they do break you will receive the items that weapon recycles into. You can see what a gun recycles into with the `item` command.
+
+![](https://cdn.discordapp.com/attachments/542248243313246208/705335407704932382/recyclesTo.png)
+
 ## Random Attacks
 You can attack random players by specifying random instead of a player mention. ex. `t-use rock random` will attack a random active player with a rock.
 
+![](https://cdn.discordapp.com/attachments/542248243313246208/705335737989464144/useWeapon.png)
+
 If you manage the server, you can force all attacks to be random with the `togglerandomonly` command, you can check all server settings available to you with the `serversettings` command.
+
+![](https://cdn.discordapp.com/attachments/542248243313246208/705336001157136455/unknown.png)
 
 ## Ammunition
 Many weapons require ammunition to fire, you can check what ammo a weapon uses with the `item` command:
