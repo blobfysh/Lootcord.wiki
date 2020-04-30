@@ -1,3 +1,5 @@
+# Quickstart
+
 ## Opening boxes
 
 You can open with `t-use <box> <optional amount>` or `t-open <box> <optional amount>`.
