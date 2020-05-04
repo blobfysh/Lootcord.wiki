@@ -64,7 +64,7 @@ Each time a member of a clan dies, they lose power and impact their clans `curre
 Your power will passively increase by 1 every **2 hours**.
 
 ## Clan Interest
-Money you put in the clan bank will gain interest every night at 12AM (UTC). The starting interest rate is 0.5% and increases by 0.5% with each member that joins the clan up to a max of 10%.
+Money you put in the clan bank will gain interest every night at 12AM (EST). The starting interest rate is 0.5% and increases by 0.5% with each member that joins the clan up to a max of 10%.
 
 **What is interest?**
 
