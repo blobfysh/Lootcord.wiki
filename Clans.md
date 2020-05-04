@@ -1,5 +1,4 @@
 # All about clans...
-**Similar to the Minecraft Factions plugin!**
 
 Clans have a maximum member limit of **20**
 
@@ -9,6 +8,8 @@ Each member can provide up to **5** power to a clan. The more members you have, 
 Clans allow you to team up with other players and combine loot into a shared inventory (vault). 
 
 Clan members cannot attack each other.
+
+Store money in a clan bank up to a cap of 10 million.
 
 All members pool their power together for a higher combined [clan power](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-power) which allows more item storage in the vault (1 power = 1 slot).
 
@@ -21,7 +22,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 | Command |                What it does               | Rank requirement |             Usage           | Example |
 | :-----: | :---------------------------------------: | :--------------: | :-------------------------: | :-----: |
 | help  | Show all clan commands | None | `t-clan help` | N/A |
-| create  | Creates a new clan at the cost of $25,000 | None | `t-clan create <clan name>` | [Link](https://cdn.discordapp.com/attachments/593560100732665886/595639500709822464/unknown.png) |
+| create  | Creates a new clan at the cost of 100,000 Lootcoin | None | `t-clan create <clan name>` | [Link](https://cdn.discordapp.com/attachments/593560100732665886/595639500709822464/unknown.png) |
 | info    | Look up information about a clan. View members, power, money, and other stuff | None | `t-clan info <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595649020932784128/claninfo.png) |
 | logs    | Look up a clans logs or view your own clan logs. Show withdraws, deposits, raids, members joining/leaving | None | `t-clan logs <clan name>` | [Link](https://cdn.discordapp.com/attachments/542248243313246208/674186225468309514/unknown.png) |
 | vault  | Similar syntax to the info command, but shows the items in a clans vault | None | `t-clan vault <clan name>` | [Link](https://cdn.discordapp.com/attachments/497302646521069570/595650066849464341/clanvault.png) |
@@ -72,6 +73,8 @@ Interest is free income added the the money in the clan bank based on how much m
 **Example**
 
 If you had $100,000 in the bank, and your interest rate was 5%, you would get $5000 every day just for having the money in the bank.
+
+Maximum interest per day caps at 100k. Interest will not go above the clan bank cap of 10 million.
 
 # Clan Raiding
 When a clan is using more power than they currently have, they can be raided with the `raid` command.
