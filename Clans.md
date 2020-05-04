@@ -13,7 +13,7 @@ Store money in a clan bank up to a cap of 10 million.
 
 All members pool their power together for a higher combined [clan power](https://github.com/blobfysh/Lootcord/wiki/Clans#clan-power) which allows more item storage in the vault (1 power = 1 slot).
 
-NEW - All money in the clan bank gets bonus interest money at the end of each day (12AM UTC). The interest rate of a clan depends on the number of members, more members = higher interest (**Each member adds 0.5% interest, up to 10% max**).
+Money in the clan bank gets bonus interest money at the end of each day (12AM EST). The interest rate of a clan depends on the number of members, more members = higher interest (**Each member adds 0.5% interest, up to 10% max**).
 # Clan Commands
 The clan command is the base command for all commands that deal with clans. Not specifying a clan sub-command will cause the command to default to the `info` sub-command. 
 
@@ -72,9 +72,9 @@ Interest is free income added the the money in the clan bank based on how much m
 
 **Example**
 
-If you had $100,000 in the bank, and your interest rate was 5%, you would get $5000 every day just for having the money in the bank.
+If you had 100,000 in the bank, and your interest rate was 5%, you would get 5000 every day just for having the money in the bank.
 
-Maximum interest per day caps at 100k. Interest will not go above the clan bank cap of 10 million.
+**Maximum interest per day caps at 100k. Interest will not go above the clan bank cap of 10 million.**
 
 # Clan Raiding
 When a clan is using more power than they currently have, they can be raided with the `raid` command.
