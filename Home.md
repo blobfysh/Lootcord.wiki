@@ -16,7 +16,7 @@ You can also view another player's inventory by specifying: `t-inv blobfysh#4679
 
 You can attack other players with `t-use <weapon> <@player>`, you can also attack random players with `t-use <weapon> random`.
 
-If you kill another player, you will receive minimum 2 items, + 1 item for every additional 5 items that player has. You will also receive 50 XP for each item stolen and **all** of that players money.
+If you kill another player, you will receive minimum 2 items, + 1 item for every additional 5 items that player has. You will also receive 50 XP for each item stolen and **75%** of that players money.
 
 More on attacking other players [here](https://github.com/blobfysh/Lootcord/wiki/Attacks)
 
