@@ -55,7 +55,7 @@ In other words, `t-clan BEST CLAN EVER` is equivalent to `t-clan info BEST CLAN 
 Clan power is separated into three categories:
 
 - **Used power** - The power a clan uses describes the amount of items they have in their vault.
-- **Current power** - The current power of a clan is the sum of every members power, this decreases each time you kill a member of the clan.
+- **Current power** - The current power of a clan is the sum of every members power, this decreases each time you kill a member of the clan, you can also decrease this by using explosives such as c4 on the clan.
 - **Max power** - The maximum possible power a clan can have.
 
 Each time a member of a clan dies, they lose power and impact their clans `current power`. **If you can bring a clans current power lower than their `used power`, they are eligible to be raided.**
@@ -84,7 +84,7 @@ When you successfully raid another clan you will see a message telling you to pi
 After the raid is finished, your clan will be put on a **1 hour** cooldown before being able to raid any other clans. Also, that clan cannot be raided again within an hour.
 
 ### Raid Rewards
-- Money stolen = 1/3rd of what clan had in bank.
+- Money stolen = 50% of money in the clan bank up to a cap of 2 million per member. This means that if you raid a clan that has 10 members, you could potentially steal up to 20,000,000.
 - A number of items from their vault depending on how much current power they had when you raided them.
 
 ### Example showing what a successful clan raid looks like:
