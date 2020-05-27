@@ -10,6 +10,6 @@ You can recycle an item with the `recycle` command: `recycle <item> <optional am
 
 ## Checking what a material can craft
 
-You can see all items a material can be used to craft with the `craftitems` command, ex. `craftitems screw` would show all items a screw can craft:
+You can see all items a material can be used to craft with the `item` command, ex. `t-item screw` would show all items a screw can craft:
 
-![](https://cdn.discordapp.com/attachments/542248243313246208/705338150695731220/unknown.png)
+![](https://cdn.discordapp.com/attachments/542248243313246208/715314183553679441/unknown.png)
